@@ -501,3 +501,5 @@ git push -u origin main
 ---
 
 _Scholarship Matcher · Education for All._
+#   S c o l e r  
+ 
